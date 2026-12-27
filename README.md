@@ -1,6 +1,6 @@
 ## Industrial Air Quality Monitoring System for Chemical Leak Detection:
-This project focuses on developing a **real-time embedded system** for monitoring industrial air quality and detecting **toxic gas leaks** using sensor integration and signal processing techniques.  
-It demonstrates expertise in **Embedded C**, **Tiva C microcontroller (TM4C123G)** programming, and **MATLAB-based analysis**.
+This project focuses on developing a **real-time embedded system** for monitoring industrial air quality and detecting abnormal CO₂ concentration levels using sensor integration and signal processing techniques.  
+It demonstrates practical experience in **Embedded C**, **Tiva C microcontroller (TM4C123G)** programming, and **MATLAB-based analysis**.
 
 ---
 
@@ -33,7 +33,7 @@ This system continuously monitors air quality parameters such as **temperature, 
 2. Interface multiple sensors — CO₂, temperature, and acoustic — with the microcontroller.  
 3. Process and analyze real-time data to identify anomalies.  
 4. Integrate **MATLAB** for signal validation and visualization.  
-5. Create a **low-cost, energy-efficient prototype** suitable for industrial use.
+5. Create a **low-cost, energy-efficient prototype** designed for potential industrial monitoring applications.
 
 ## Hardware Components
 - **Tiva C LaunchPad (TM4C123GXL)**  
