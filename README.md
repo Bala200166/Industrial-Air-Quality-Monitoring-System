@@ -29,7 +29,7 @@ Chemical leaks in industrial environments can cause severe safety hazards.
 This system continuously monitors air quality parameters such as **temperature, gas concentration, and sound anomalies**, triggering early alerts in case of unsafe conditions.
 
 ## Objectives
-1. Build a reliable embedded safety system for chemical leak detection.  
+1. Develop an embedded prototype for industrial air quality monitoring and anomaly detection.  
 2. Interface multiple sensors — CO₂, temperature, and acoustic — with the microcontroller.  
 3. Process and analyze real-time data to identify anomalies.  
 4. Integrate **MATLAB** for signal validation and visualization.  
