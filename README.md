@@ -2,6 +2,28 @@
 This project focuses on developing a **real-time embedded system** for monitoring industrial air quality and detecting **toxic gas leaks** using sensor integration and signal processing techniques.  
 It demonstrates expertise in **Embedded C**, **Tiva C microcontroller (TM4C123G)** programming, and **MATLAB-based analysis**.
 
+---
+
+## Résumé du projet — Français
+
+Projet académique réalisé en équipe portant sur le développement d'un prototype de système embarqué de surveillance de la qualité de l'air en milieu industriel, basé sur un microcontrôleur Tiva C (TM4C123G).
+
+**Compétences techniques mobilisées :**
+
+- Programmation en C embarqué
+- Interfaçage de capteurs de CO₂, de température et de signaux acoustiques
+- Acquisition de données via ADC
+- Filtrage et traitement de signaux
+- Détection d'anomalies par seuils
+- Communication Bluetooth (HC-05)
+- Analyse et visualisation des données sous MATLAB
+- Intégration matériel-logiciel
+- Prototypage et tests fonctionnels
+
+Prototype expérimental développé dans un cadre académique.
+
+---
+
 ## Project Overview:
 Chemical leaks in industrial environments can cause severe safety hazards.  
 This system continuously monitors air quality parameters such as **temperature, gas concentration, and sound anomalies**, triggering early alerts in case of unsafe conditions.
